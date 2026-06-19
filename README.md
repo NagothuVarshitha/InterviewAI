@@ -109,8 +109,6 @@ InterviewAI/
 └── README.md
 ```
 
-## 📸 Screenshots
-
 ### Dashboard
 
 * User Dashboard
